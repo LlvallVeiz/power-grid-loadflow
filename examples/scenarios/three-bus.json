@@ -1,0 +1,99 @@
+{
+  "name": "Three-bus teaching case",
+  "base_mva": 100.0,
+  "description": "Small slack/PV/PQ triangle with an off-nominal tap.",
+  "buses": [
+    {
+      "bus_id": 1,
+      "bus_type": "slack",
+      "p_load_mw": 0.0,
+      "q_load_mvar": 0.0,
+      "p_gen_mw": 0.0,
+      "q_gen_mvar": 0.0,
+      "v_set_pu": 1.02,
+      "angle_set_deg": 0.0,
+      "v_min_pu": 0.95,
+      "v_max_pu": 1.05,
+      "q_min_mvar": null,
+      "q_max_mvar": null,
+      "base_kv": null,
+      "shunt_g_pu": 0.0,
+      "shunt_b_pu": 0.0,
+      "name": "Slack"
+    },
+    {
+      "bus_id": 2,
+      "bus_type": "pv",
+      "p_load_mw": 0.0,
+      "q_load_mvar": 0.0,
+      "p_gen_mw": 60.0,
+      "q_gen_mvar": 0.0,
+      "v_set_pu": 1.01,
+      "angle_set_deg": 0.0,
+      "v_min_pu": 0.95,
+      "v_max_pu": 1.05,
+      "q_min_mvar": null,
+      "q_max_mvar": null,
+      "base_kv": null,
+      "shunt_g_pu": 0.0,
+      "shunt_b_pu": 0.0,
+      "name": "PV generator"
+    },
+    {
+      "bus_id": 3,
+      "bus_type": "pq",
+      "p_load_mw": 110.0,
+      "q_load_mvar": 40.0,
+      "p_gen_mw": 0.0,
+      "q_gen_mvar": 0.0,
+      "v_set_pu": 1.0,
+      "angle_set_deg": 0.0,
+      "v_min_pu": 0.95,
+      "v_max_pu": 1.05,
+      "q_min_mvar": null,
+      "q_max_mvar": null,
+      "base_kv": null,
+      "shunt_g_pu": 0.0,
+      "shunt_b_pu": 0.0,
+      "name": "Load"
+    }
+  ],
+  "branches": [
+    {
+      "from_bus": 1,
+      "to_bus": 3,
+      "r_pu": 0.02,
+      "x_pu": 0.06,
+      "b_pu": 0.03,
+      "tap_ratio": 1.0,
+      "shift_deg": 0.0,
+      "rate_mva": 120.0,
+      "in_service": true,
+      "name": "1-3"
+    },
+    {
+      "from_bus": 2,
+      "to_bus": 3,
+      "r_pu": 0.025,
+      "x_pu": 0.075,
+      "b_pu": 0.025,
+      "tap_ratio": 1.0,
+      "shift_deg": 0.0,
+      "rate_mva": 100.0,
+      "in_service": true,
+      "name": "2-3"
+    },
+    {
+      "from_bus": 1,
+      "to_bus": 2,
+      "r_pu": 0.0,
+      "x_pu": 0.04,
+      "b_pu": 0.0,
+      "tap_ratio": 1.02,
+      "shift_deg": 0.0,
+      "rate_mva": 90.0,
+      "in_service": true,
+      "name": "1-2 (tap 1.02)"
+    }
+  ]
+}

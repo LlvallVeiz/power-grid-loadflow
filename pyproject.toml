@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-grid-loadflow"
+version = "1.0.0"
+description = "AC load-flow analysis from first principles: Newton-Raphson, Gauss-Seidel and fast-decoupled solvers, branch flows, losses, limit checks and N-1 screening, validated on the IEEE 9-bus system."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "matplotlib>=3.6"]
+keywords = ["power-systems", "load-flow", "power-flow", "newton-raphson",
+            "ieee-9-bus", "contingency-analysis", "electrical-engineering"]
+
+[project.scripts]
+power-grid-loadflow = "power_grid_loadflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,120 @@
+{
+  "summary": {
+    "network": "Three-bus teaching case",
+    "method": "newton-raphson",
+    "converged": true,
+    "iterations": 3,
+    "final_mismatch_pu": 5.794975610484698e-12,
+    "base_mva": 100.0,
+    "total_generation_mw": 111.55510016611841,
+    "total_load_mw": 110.0,
+    "total_load_mvar": 40.0,
+    "total_losses_mw": 1.5551001661184074,
+    "min_voltage_pu": 0.9901192152317072,
+    "max_voltage_pu": 1.02
+  },
+  "headline": {
+    "network": "Three-bus teaching case",
+    "method": "newton-raphson",
+    "converged": true,
+    "iterations": 3,
+    "final_mismatch_pu": 5.794975610484698e-12,
+    "buses": 3,
+    "branches_in_service": 3,
+    "total_load_mw": 110.0,
+    "total_load_mvar": 40.0,
+    "total_generation_mw": 111.55510016611841,
+    "slack_p_mw": 51.55510016569266,
+    "slack_q_mvar": 4.455036180664905,
+    "losses_mw": 1.5551001661184074,
+    "losses_pct_of_load": 1.4137274237440067,
+    "min_voltage_pu": 0.9901192152317072,
+    "max_voltage_pu": 1.02,
+    "most_loaded_branch": "1-3",
+    "max_loading_pct": 57.01670628599677,
+    "violation_count": 0
+  },
+  "buses": [
+    {
+      "bus": 1,
+      "type": "slack",
+      "v_pu": 1.02,
+      "angle_deg": 0.0,
+      "p_gen_mw": 51.55510016569266,
+      "q_gen_mvar": 4.455036180664905,
+      "p_load_mw": 0.0,
+      "q_load_mvar": 0.0
+    },
+    {
+      "bus": 2,
+      "type": "pv",
+      "v_pu": 1.01,
+      "angle_deg": 0.23167828933959836,
+      "p_gen_mw": 59.9999999999008,
+      "q_gen_mvar": 34.96989957240909,
+      "p_load_mw": 0.0,
+      "q_load_mvar": 0.0
+    },
+    {
+      "bus": 3,
+      "type": "pq",
+      "v_pu": 0.9901192152317072,
+      "angle_deg": -1.751051023190838,
+      "p_gen_mw": 5.24948973179562e-10,
+      "q_gen_mvar": 5.794973390038649e-10,
+      "p_load_mw": 110.0,
+      "q_load_mvar": 40.0
+    }
+  ],
+  "branches": [
+    {
+      "branch": "1-3",
+      "from_bus": 1,
+      "to_bus": 3,
+      "in_service": true,
+      "p_from_mw": 61.76503345285036,
+      "q_from_mvar": 29.434393970005463,
+      "p_to_mw": -60.84700019475111,
+      "q_to_mvar": -29.71139828626445,
+      "loss_mw": 0.9180332580992498,
+      "loss_mvar": -0.2770043162589886,
+      "s_from_mva": 68.42004754319612,
+      "s_to_mva": 67.71354828116068,
+      "loading_pct": 57.01670628599677,
+      "rate_mva": 120.0
+    },
+    {
+      "branch": "2-3",
+      "from_bus": 2,
+      "to_bus": 3,
+      "in_service": true,
+      "p_from_mw": 49.79006671274316,
+      "q_from_mvar": 9.699257361750007,
+      "p_to_mw": -49.152999804723954,
+      "q_to_mvar": -10.288601713156227,
+      "loss_mw": 0.6370669080192073,
+      "loss_mvar": -0.5893443514062202,
+      "s_from_mva": 50.725992712108415,
+      "s_to_mva": 50.21825081596485,
+      "loading_pct": 50.72599271210842,
+      "rate_mva": 100.0
+    },
+    {
+      "branch": "1-2 (tap 1.02)",
+      "from_bus": 1,
+      "to_bus": 2,
+      "in_service": true,
+      "p_from_mw": -10.209933287157671,
+      "q_from_mvar": -24.979357789340376,
+      "p_to_mw": 10.209933287157673,
+      "q_to_mvar": 25.270642210659446,
+      "loss_mw": 1.7763568394002505e-15,
+      "loss_mvar": 0.2912844213190695,
+      "s_from_mva": 26.98538592082926,
+      "s_to_mva": 27.255239780038135,
+      "loading_pct": 30.28359975559793,
+      "rate_mva": 90.0
+    }
+  ],
+  "violations": []
+}
